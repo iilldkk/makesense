@@ -1,0 +1,7 @@
+{
+  "name": "MakeSense",
+  "description": "An ephemeral social connection app that matches you with people within 20km who share your current doubts, views, or moods.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
